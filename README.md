@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Aryan Patil</h1>
+<h1 align="center">Hello, I'm Aryan Patil</h1>
 
 <p align="center">
 Software Engineer. I build production ready apps and AI products, mostly with TypeScript, React, and Python and Go.
